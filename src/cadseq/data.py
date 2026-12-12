@@ -150,7 +150,8 @@ def decode(tokens, params, scale, origin):
         if token not in FIELDS:
             raise ValueError(f"Unexpected token {token}")
         p = {
-            PARAMS[k]: float(values[k] * scale + (origin[k] if k < 3 else 0))
+            PARAMS[k]: float(values[k]) * float(scale)
+            + (float(origin[k]) if k < 3 else 0.0)
             for k in FIELDS[token]
         }
         deps = []

@@ -62,6 +62,19 @@ def test_analytic_box_and_hole_volume():
     assert sum(t[0] == 3 for t in tags) == 0
 
 
+def test_near_coincident_boss_solids_have_near_unit_iou():
+    ops = program(np.random.default_rng(123), "boss")
+    a = execute(ops)
+    perturbed = [
+        {**op, "params": {k: float(np.float32(v)) for k, v in op["params"].items()}}
+        for op in ops
+    ]
+    # Preserve the support plane while perturbing all dimensions at float32 resolution.
+    perturbed[2]["params"]["z"] = perturbed[1]["params"]["distance"]
+    b = execute(perturbed)
+    assert solid_iou(a, b) == pytest.approx(1, abs=1e-6)
+
+
 def test_face_mapping_is_not_order_dependent():
     solid = execute(program(np.random.default_rng(2), "boss"))
     faces = entities(solid, TopAbs_FACE)

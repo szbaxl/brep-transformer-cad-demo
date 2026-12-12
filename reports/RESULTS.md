@@ -32,7 +32,7 @@ The four classes distinguish additive/cut side/end faces. Novel combinations con
 
 `geometry`: face attributes → Transformer. `geometry_graph`: face GAT → Transformer. `predicted`: frozen recognizer probabilities + inferred feature-instance graph → Transformer. `oracle`: true face classes + the same instance heuristic → Transformer. `gru`: predicted feature graph → GRU. Oracle does not receive operation instances or the target sequence.
 
-Parameter errors include only matching operation positions/types; the matched count and relative error are in results.json. Chamfer is symmetric mean nearest-neighbor distance from 2048 area-weighted surface samples, divided by the input maximum extent; it has sampling noise even for identical solids. Solid IoU uses exact OCCT Boolean intersection volumes. Failed executions count as IoU zero and are excluded from Chamfer only.
+Parameter errors include only matching operation positions/types; the matched count and relative error are in results.json. Chamfer is symmetric mean nearest-neighbor distance from 2048 area-weighted surface samples, divided by the input maximum extent; it has sampling noise even for identical solids. Solid IoU uses OCCT Boolean intersection volumes with a fuzzy tolerance of max(1e-7 mm, 1e-7 × maximum extent) for nearly coincident predicted surfaces. Failed executions count as IoU zero and are excluded from Chamfer only.
 
 The grammar constrains token types and provides sketch/base references. Circular sketch Z is tied to the generated base top plane. Execution success is therefore read alongside IoU. No learned dependency head or dependency F1 is claimed. Geometry is an alternative-validity check; exact match of the source sequence is not the sole criterion.
 

@@ -38,7 +38,7 @@ The official-data audit parses actual timeline entity/profile references and con
 - Free-running token accuracy penalizes length mismatches; teacher-forced accuracy is reported separately.
 - Parameter MAE is conditional on matched positions/types; the matching count is included. It cannot compensate for a wrong operation sequence.
 - A valid program must produce one connected, positive-volume solid, and each Boolean must have a measurable effect. Token grammar success alone does not establish geometric validity.
-- Solid IoU comes from exact Boolean intersection volumes. Failed programs receive zero IoU.
+- Solid IoU comes from OCCT Boolean intersection volumes. A scale-aware fuzzy tolerance of `max(1e-7 mm, 1e-7 × maximum extent)` handles nearly coincident faces after float32 parameter prediction. Denormalization explicitly promotes values to Python float before scaling, avoiding NumPy-version-dependent scalar promotion. Failed programs receive zero IoU.
 - Symmetric surface Chamfer uses 2048 independently sampled, area-weighted mesh points on each shape and is divided by input length scale. Independent samples create a nonzero distance floor. Tessellation and sampling settings are fixed.
 - Softmax values are uncalibrated. The low official-sample transfer score is retained to show the substantial gap between the procedural families and real designs.
 

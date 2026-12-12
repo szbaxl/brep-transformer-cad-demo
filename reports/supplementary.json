@@ -95,7 +95,7 @@
         "execution_success": 1.0,
         "mean_solid_iou_all_cases_failures_zero": 0.8456903692975382,
         "mean_normalized_chamfer_successes_only": 0.02466286015019828,
-        "median_inference_ms": 8.448450011201203,
+        "median_inference_ms": 8.372600001166575,
         "mean_generated_length": 4.333333333333333,
         "dependencies": "sketch/base references supplied by grammar rules; no learned dependency F1 reported",
         "decoding": "free running with typed sketch/extrude grammar; no target tokens or target parameters fed during generation"
@@ -121,7 +121,7 @@
             "EXTRUDE_JOIN",
             "EOS"
           ],
-          "inference_ms": 627.7776999922935,
+          "inference_ms": 840.1744999864604,
           "eos_emitted": true,
           "execution_success": true,
           "solid_iou": 0.8836074407099052,
@@ -171,7 +171,7 @@
             }
           ],
           "predicted_volume_mm3": 13176.387532616181,
-          "geometry_evaluation_ms": 48.491999972611666
+          "geometry_evaluation_ms": 43.429600016679615
         },
         {
           "id": "design_0010",
@@ -197,7 +197,7 @@
             "EXTRUDE_JOIN",
             "EOS"
           ],
-          "inference_ms": 10.017900000093505,
+          "inference_ms": 10.921300010522828,
           "eos_emitted": true,
           "execution_success": true,
           "solid_iou": 0.8894667396665921,
@@ -269,7 +269,7 @@
             }
           ],
           "predicted_volume_mm3": 10067.293756717516,
-          "geometry_evaluation_ms": 72.73929999792017
+          "geometry_evaluation_ms": 74.24509999691509
         },
         {
           "id": "design_0011",
@@ -295,7 +295,7 @@
             "EXTRUDE_CUT",
             "EOS"
           ],
-          "inference_ms": 9.757200023159385,
+          "inference_ms": 9.229699993738905,
           "eos_emitted": true,
           "execution_success": true,
           "solid_iou": 0.6936578691115423,
@@ -367,7 +367,7 @@
             }
           ],
           "predicted_volume_mm3": 7934.419866622102,
-          "geometry_evaluation_ms": 76.61300001200289
+          "geometry_evaluation_ms": 69.24360000994056
         },
         {
           "id": "design_0012",
@@ -385,7 +385,7 @@
             "EXTRUDE_NEW",
             "EOS"
           ],
-          "inference_ms": 4.7627000021748245,
+          "inference_ms": 5.211300012888387,
           "eos_emitted": true,
           "execution_success": true,
           "solid_iou": 0.8114649639982515,
@@ -413,7 +413,7 @@
             }
           ],
           "predicted_volume_mm3": 9602.92321451901,
-          "geometry_evaluation_ms": 17.382899997755885
+          "geometry_evaluation_ms": 15.92730000265874
         },
         {
           "id": "design_0013",
@@ -435,7 +435,7 @@
             "EXTRUDE_JOIN",
             "EOS"
           ],
-          "inference_ms": 7.139699999243021,
+          "inference_ms": 7.515500008594245,
           "eos_emitted": true,
           "execution_success": true,
           "solid_iou": 0.9417774019903937,
@@ -485,7 +485,7 @@
             }
           ],
           "predicted_volume_mm3": 7838.882930654199,
-          "geometry_evaluation_ms": 42.25740002584644
+          "geometry_evaluation_ms": 40.787799982354045
         },
         {
           "id": "design_0014",
@@ -507,7 +507,7 @@
             "EXTRUDE_CUT",
             "EOS"
           ],
-          "inference_ms": 7.076799985952675,
+          "inference_ms": 7.423999981256202,
           "eos_emitted": true,
           "execution_success": true,
           "solid_iou": 0.8541678003085446,
@@ -557,7 +557,7 @@
             }
           ],
           "predicted_volume_mm3": 10374.42496676791,
-          "geometry_evaluation_ms": 43.46610000357032
+          "geometry_evaluation_ms": 42.12309999275021
         }
       ]
     }

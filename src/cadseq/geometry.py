@@ -32,7 +32,7 @@ from OCP.TopAbs import (
 )
 from OCP.TopExp import TopExp
 from OCP.TopLoc import TopLoc_Location
-from OCP.TopTools import TopTools_IndexedMapOfShape
+from OCP.TopTools import TopTools_IndexedMapOfShape, TopTools_ListOfShape
 from OCP.TopoDS import TopoDS
 from OCP.gp import gp_Pnt, gp_Vec, gp_Ax2, gp_Dir
 
@@ -389,7 +389,15 @@ def execute(operations, with_history=False):
 
 
 def solid_iou(a, b):
-    common = BRepAlgoAPI_Common(a, b)
+    # Parameter heads use float32; near-coincident faces need a scale-aware tolerance.
+    scale = float(max(np.max(bbox(a)[1] - bbox(a)[0]), np.max(bbox(b)[1] - bbox(b)[0])))
+    arguments, tools = TopTools_ListOfShape(), TopTools_ListOfShape()
+    arguments.Append(a)
+    tools.Append(b)
+    common = BRepAlgoAPI_Common()
+    common.SetArguments(arguments)
+    common.SetTools(tools)
+    common.SetFuzzyValue(max(1e-7, scale * 1e-7))
     common.Build()
     if not common.IsDone():
         raise ValueError("Intersection failed")

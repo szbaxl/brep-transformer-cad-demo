@@ -229,6 +229,10 @@ def main():
     results = {
         "dataset_seed": manifest["seed"],
         "training_source": manifest["source"],
+        "numerics": {
+            "parameter_denormalization": "Python float before scaling (float64)",
+            "intersection_fuzzy_tolerance_mm": "max(1e-7, 1e-7 * maximum extent of either solid)",
+        },
         "splits": {
             s: sum(x["split"] == s for x in samples)
             for s in {x["split"] for x in samples}

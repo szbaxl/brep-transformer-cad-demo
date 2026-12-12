@@ -19,7 +19,7 @@
       "EXTRUDE_CUT",
       "EOS"
     ],
-    "inference_ms": 6.2098999915178865,
+    "inference_ms": 5.806799978017807,
     "eos_emitted": true,
     "execution_success": true,
     "solid_iou": 0.9774196544154554,
@@ -69,7 +69,7 @@
       }
     ],
     "predicted_volume_mm3": 13355.838717225397,
-    "geometry_evaluation_ms": 50.619900022866204
+    "geometry_evaluation_ms": 44.83309999341145
   },
   {
     "id": "design_0442",
@@ -95,7 +95,7 @@
       "EXTRUDE_CUT",
       "EOS"
     ],
-    "inference_ms": 8.038600004510954,
+    "inference_ms": 9.987900004489347,
     "eos_emitted": true,
     "execution_success": true,
     "solid_iou": 0.7790646615336287,
@@ -167,6 +167,6 @@
       }
     ],
     "predicted_volume_mm3": 7006.503729112488,
-    "geometry_evaluation_ms": 86.4863000169862
+    "geometry_evaluation_ms": 104.2957000026945
   }
 ]
