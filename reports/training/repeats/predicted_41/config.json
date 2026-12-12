@@ -1,0 +1,17 @@
+{
+  "stage": "planning",
+  "model": "gat",
+  "condition": "predicted",
+  "decoder": "transformer",
+  "data": "data/processed",
+  "recognizer": "outputs/gat/best.pt",
+  "output": "outputs/repeats/predicted_41",
+  "epochs": 180,
+  "seed": 41,
+  "batch_size": 32,
+  "lr": 0.001,
+  "device": "cpu",
+  "resume": false,
+  "overfit": 0,
+  "graph": true
+}

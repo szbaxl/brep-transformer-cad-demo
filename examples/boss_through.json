@@ -1,0 +1,57 @@
+{
+  "id": "design_0420",
+  "group": "design_0420",
+  "split": "novel_combination",
+  "family": "boss_through",
+  "cache": "design_0420.npz",
+  "sha256": "d90fef4b3d0dbf5a605a8e7730f1559ebcc76ab1c20c237a13815d39a79f8f2c",
+  "operations": [
+    {
+      "type": "SKETCH_RECT",
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "width": 27.05539747821417,
+        "height": 34.54599602303189
+      }
+    },
+    {
+      "type": "EXTRUDE_NEW",
+      "params": {
+        "distance": 6.667548282855565
+      }
+    },
+    {
+      "type": "SKETCH_CIRCLE",
+      "params": {
+        "x": 7.575511293899969,
+        "y": 17.272998011515945,
+        "z": 6.667548282855565,
+        "radius": 3.322695536354721
+      }
+    },
+    {
+      "type": "EXTRUDE_JOIN",
+      "params": {
+        "distance": 7.545643487830677
+      }
+    },
+    {
+      "type": "SKETCH_CIRCLE",
+      "params": {
+        "x": 19.750440159096346,
+        "y": 17.272998011515945,
+        "z": 6.667548282855565,
+        "radius": 3.932251401266295
+      }
+    },
+    {
+      "type": "EXTRUDE_CUT",
+      "params": {
+        "distance": -6.667548282855565
+      }
+    }
+  ],
+  "source": "procedural_occt"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "design_0000",
+  "group": "design_0000",
+  "split": "test",
+  "family": "base",
+  "cache": "design_0000.npz",
+  "sha256": "64b137953f98108d60b8e1781c832205ad7c65fa617153dd20463eb110ffb318",
+  "operations": [
+    {
+      "type": "SKETCH_RECT",
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "width": 45.12965347086514,
+        "height": 35.6111096036964
+      }
+    },
+    {
+      "type": "EXTRUDE_NEW",
+      "params": {
+        "distance": 9.993630332371865
+      }
+    }
+  ],
+  "source": "procedural_occt"
+}

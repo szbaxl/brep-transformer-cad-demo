@@ -1,0 +1,172 @@
+[
+  {
+    "id": "design_0002",
+    "family": "pocket",
+    "split": "test",
+    "exact_match": true,
+    "normalized_edit_distance": 0.0,
+    "predicted_tokens": [
+      "SKETCH_RECT",
+      "EXTRUDE_NEW",
+      "SKETCH_CIRCLE",
+      "EXTRUDE_CUT",
+      "EOS"
+    ],
+    "target_tokens": [
+      "SKETCH_RECT",
+      "EXTRUDE_NEW",
+      "SKETCH_CIRCLE",
+      "EXTRUDE_CUT",
+      "EOS"
+    ],
+    "inference_ms": 6.2098999915178865,
+    "eos_emitted": true,
+    "execution_success": true,
+    "solid_iou": 0.9774196544154554,
+    "normalized_chamfer": 0.019621522551492316,
+    "predicted_operations": [
+      {
+        "type": "SKETCH_RECT",
+        "params": {
+          "x": 0.04030954450659295,
+          "y": 0.04275603806478566,
+          "z": 0.037064944527605725,
+          "width": 35.667332220425074,
+          "height": 32.97212709205329
+        },
+        "depends_on": []
+      },
+      {
+        "type": "EXTRUDE_NEW",
+        "params": {
+          "distance": 11.652405675768295
+        },
+        "depends_on": [
+          0
+        ]
+      },
+      {
+        "type": "SKETCH_CIRCLE",
+        "params": {
+          "x": 17.659598298729286,
+          "y": 21.621372839247353,
+          "z": 11.6894706202959,
+          "radius": 5.593334586674757
+        },
+        "depends_on": [
+          1
+        ]
+      },
+      {
+        "type": "EXTRUDE_CUT",
+        "params": {
+          "distance": -3.537783352599746
+        },
+        "depends_on": [
+          2,
+          1
+        ]
+      }
+    ],
+    "predicted_volume_mm3": 13355.838717225397,
+    "geometry_evaluation_ms": 50.619900022866204
+  },
+  {
+    "id": "design_0442",
+    "family": "boss_through",
+    "split": "novel_combination",
+    "exact_match": false,
+    "normalized_edit_distance": 0.14285714285714285,
+    "predicted_tokens": [
+      "SKETCH_RECT",
+      "EXTRUDE_NEW",
+      "SKETCH_CIRCLE",
+      "EXTRUDE_JOIN",
+      "SKETCH_CIRCLE",
+      "EXTRUDE_JOIN",
+      "EOS"
+    ],
+    "target_tokens": [
+      "SKETCH_RECT",
+      "EXTRUDE_NEW",
+      "SKETCH_CIRCLE",
+      "EXTRUDE_JOIN",
+      "SKETCH_CIRCLE",
+      "EXTRUDE_CUT",
+      "EOS"
+    ],
+    "inference_ms": 8.038600004510954,
+    "eos_emitted": true,
+    "execution_success": true,
+    "solid_iou": 0.7790646615336287,
+    "normalized_chamfer": 0.04337615846467725,
+    "predicted_operations": [
+      {
+        "type": "SKETCH_RECT",
+        "params": {
+          "x": 0.028654858709466522,
+          "y": 0.029374470434141986,
+          "z": 0.0279890531262525,
+          "width": 24.81543453120298,
+          "height": 23.084911730169935
+        },
+        "depends_on": []
+      },
+      {
+        "type": "EXTRUDE_NEW",
+        "params": {
+          "distance": 10.304496161246291
+        },
+        "depends_on": [
+          0
+        ]
+      },
+      {
+        "type": "SKETCH_CIRCLE",
+        "params": {
+          "x": 7.942414934045754,
+          "y": 11.868062647388745,
+          "z": 10.332485214372543,
+          "radius": 3.3411655537705354
+        },
+        "depends_on": [
+          1
+        ]
+      },
+      {
+        "type": "EXTRUDE_JOIN",
+        "params": {
+          "distance": 9.758025420215688
+        },
+        "depends_on": [
+          2,
+          1
+        ]
+      },
+      {
+        "type": "SKETCH_CIRCLE",
+        "params": {
+          "x": 18.185118030767942,
+          "y": 11.169324484963687,
+          "z": 10.332485214372543,
+          "radius": 4.860727121236152
+        },
+        "depends_on": [
+          1
+        ]
+      },
+      {
+        "type": "EXTRUDE_JOIN",
+        "params": {
+          "distance": 10.25560908298343
+        },
+        "depends_on": [
+          4,
+          1
+        ]
+      }
+    ],
+    "predicted_volume_mm3": 7006.503729112488,
+    "geometry_evaluation_ms": 86.4863000169862
+  }
+]

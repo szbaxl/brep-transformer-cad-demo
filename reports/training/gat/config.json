@@ -1,0 +1,17 @@
+{
+  "stage": "recognition",
+  "model": "gat",
+  "condition": "predicted",
+  "decoder": "transformer",
+  "data": "data/processed",
+  "recognizer": "outputs/gat/best.pt",
+  "output": "outputs/gat",
+  "epochs": 100,
+  "seed": 23,
+  "batch_size": 32,
+  "lr": 0.002,
+  "device": "cpu",
+  "resume": false,
+  "overfit": 0,
+  "graph": true
+}

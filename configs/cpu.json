@@ -1,0 +1,7 @@
+{
+  "corpus": {"id_designs": 420, "novel_combination_designs": 60, "seed": 17, "units": "mm", "group_split": [0.7, 0.15, 0.15]},
+  "training": {"seed": 23, "device": "cpu", "batch_size": 32, "optimizer": "AdamW", "planner_lr": 0.001, "recognition_lr": 0.002, "weight_decay": 0.0001, "recognition_epochs": 100, "planning_epochs": 180},
+  "model": {"hidden": 64, "attention_heads": 4, "graph_layers": 2, "decoder_layers": 2, "transformer_dropout": 0.05},
+  "loss": {"face_ce_weights": "inverse square-root of train face counts, normalized to mean one", "planner": "token CE + 12 * typed parameter MSE"},
+  "selection": "minimum validation loss; test and novel-combination splits never used for checkpoint selection"
+}

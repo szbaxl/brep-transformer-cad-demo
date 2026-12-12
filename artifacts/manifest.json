@@ -1,0 +1,65 @@
+[
+  {
+    "file": "mlp.pt",
+    "sha256": "f3e40f3f0c58f8c40f2b3d4568b31c5878788f5d18fedb6d888924d71cedc02f",
+    "bytes": 29717,
+    "epoch": 99,
+    "parameters": 6532,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  },
+  {
+    "file": "gat.pt",
+    "sha256": "fd8453624f9f6a067ff6f980551a470f409b48055bd55eca0b0c3b1caae4acc8",
+    "bytes": 303901,
+    "epoch": 99,
+    "parameters": 73532,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  },
+  {
+    "file": "geometry.pt",
+    "sha256": "410c0d82e789b6a2397834c5b0962a999a180787f7bd1fbd39017be804a0d4a3",
+    "bytes": 455091,
+    "epoch": 171,
+    "parameters": 108608,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  },
+  {
+    "file": "geometry_graph.pt",
+    "sha256": "1a706b8f7e75ee17d8822d0e6a0b507fb0333790698242969998d21af9c735c0",
+    "bytes": 731873,
+    "epoch": 156,
+    "parameters": 175608,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  },
+  {
+    "file": "predicted.pt",
+    "sha256": "48cf293b0cf6843642cf65f175eea5fcd2132b181f0edc78cf227573c1b5604d",
+    "bytes": 732442,
+    "epoch": 158,
+    "parameters": 175864,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  },
+  {
+    "file": "oracle.pt",
+    "sha256": "5e836ec0387468e632a6ef9017427d9b4c79852b0e954cbfa681b1d38b59d88d",
+    "bytes": 727369,
+    "epoch": 158,
+    "parameters": 175864,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  },
+  {
+    "file": "gru.pt",
+    "sha256": "e06f39a039a43c53dfe5e35f2c5012529a2f32039a0b2eeae146f788ef6b8cf9",
+    "bytes": 482122,
+    "epoch": 166,
+    "parameters": 116792,
+    "source": "procedural OCCT only",
+    "license": "MIT"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "id": "design_0137",
+  "group": "design_0137",
+  "split": "test",
+  "family": "double_pocket",
+  "cache": "design_0137.npz",
+  "sha256": "cc7dd3a5298764cf5f0faf9757051cf32948114f7f36827fcc1c62dcf2339fad",
+  "operations": [
+    {
+      "type": "SKETCH_RECT",
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "width": 45.82883589838676,
+        "height": 30.496770764606122
+      }
+    },
+    {
+      "type": "EXTRUDE_NEW",
+      "params": {
+        "distance": 6.106113979864308
+      }
+    },
+    {
+      "type": "SKETCH_CIRCLE",
+      "params": {
+        "x": 12.832074051548293,
+        "y": 15.248385382303061,
+        "z": 6.106113979864308,
+        "radius": 4.791753093013709
+      }
+    },
+    {
+      "type": "EXTRUDE_CUT",
+      "params": {
+        "distance": -2.9698154703891695
+      }
+    },
+    {
+      "type": "SKETCH_CIRCLE",
+      "params": {
+        "x": 33.45505020582233,
+        "y": 15.248385382303061,
+        "z": 6.106113979864308,
+        "radius": 3.3930354449482216
+      }
+    },
+    {
+      "type": "EXTRUDE_CUT",
+      "params": {
+        "distance": -4.729856482509665
+      }
+    }
+  ],
+  "source": "procedural_occt"
+}

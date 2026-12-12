@@ -1,0 +1,42 @@
+{
+  "id": "design_0003",
+  "group": "design_0003",
+  "split": "test",
+  "family": "through",
+  "cache": "design_0003.npz",
+  "sha256": "df9a5064811df13fd50d99ec2af4c82d45d154f5dd55e42fe0936a814cce6be3",
+  "operations": [
+    {
+      "type": "SKETCH_RECT",
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "width": 33.98804584844931,
+        "height": 24.17549036530545
+      }
+    },
+    {
+      "type": "EXTRUDE_NEW",
+      "params": {
+        "distance": 7.792050724927522
+      }
+    },
+    {
+      "type": "SKETCH_CIRCLE",
+      "params": {
+        "x": 22.378394301731106,
+        "y": 11.39374670432814,
+        "z": 7.792050724927522,
+        "radius": 4.454062220866042
+      }
+    },
+    {
+      "type": "EXTRUDE_CUT",
+      "params": {
+        "distance": -7.792050724927522
+      }
+    }
+  ],
+  "source": "procedural_occt"
+}

@@ -1,0 +1,42 @@
+{
+  "id": "design_0002",
+  "group": "design_0002",
+  "split": "test",
+  "family": "pocket",
+  "cache": "design_0002.npz",
+  "sha256": "99af66aca433978f6f65b6c078f98095c0a42e2fafd75063a802d407e699bef4",
+  "operations": [
+    {
+      "type": "SKETCH_RECT",
+      "params": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0,
+        "width": 35.85964061324157,
+        "height": 32.957145395433315
+      }
+    },
+    {
+      "type": "EXTRUDE_NEW",
+      "params": {
+        "distance": 11.61080928167829
+      }
+    },
+    {
+      "type": "SKETCH_CIRCLE",
+      "params": {
+        "x": 17.458461105672335,
+        "y": 21.477436507959176,
+        "z": 11.61080928167829,
+        "radius": 5.434276914341321
+      }
+    },
+    {
+      "type": "EXTRUDE_CUT",
+      "params": {
+        "distance": -3.876824907426455
+      }
+    }
+  ],
+  "source": "procedural_occt"
+}

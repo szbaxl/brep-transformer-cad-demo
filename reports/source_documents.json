@@ -1,0 +1,32 @@
+{
+  "sources": [
+    "https://github.com/AutodeskAILab/Fusion360GalleryDataset",
+    "https://github.com/AutodeskAILab/BRepNet"
+  ],
+  "documents": [
+    {
+      "document": "BRepNet-environment.yml",
+      "sha256": "27e76c4096d825491e41e1d13c0039d9d451bbf77f43a1d0190884d561e5afab"
+    },
+    {
+      "document": "BRepNet-README.md",
+      "sha256": "e77beeb58223277c054f34a25440833c0f9d54601c395b475ec6e748d9dfadfc"
+    },
+    {
+      "document": "Fusion360GalleryDataset-docs_reconstruction.md",
+      "sha256": "333985a555c8b3b87e5a6a38947af52da2e8735b9327e366566a38a1d5d81631"
+    },
+    {
+      "document": "Fusion360GalleryDataset-docs_segmentation.md",
+      "sha256": "fb38258a263a76420e9d31d6deb9d3bf4423afbe8e03c242617f063d4dc916d6"
+    },
+    {
+      "document": "Fusion360GalleryDataset-LICENSE.md",
+      "sha256": "22fdf8fdcc5e5e82bc5d394d0f2ff85439e36ab8856706694bf3b3ad61457907"
+    },
+    {
+      "document": "Fusion360GalleryDataset-README.md",
+      "sha256": "7c465f52543fcbf58b5ce737c7b713b140772ae18da1aebc86958d2b43791211"
+    }
+  ]
+}
