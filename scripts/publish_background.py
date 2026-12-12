@@ -6,8 +6,10 @@ import os
 from pathlib import Path
 import re
 import subprocess
-import urllib.error
 import urllib.request
+import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -25,6 +27,10 @@ def main():
     env = os.environ.copy()
     env.update(GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never")
     proxies = urllib.request.getproxies()
+    http = requests.Session()
+    http.trust_env = False
+    http.proxies.update({k: v for k, v in proxies.items() if k in ("http", "https")})
+    http.mount("https://", HTTPAdapter(max_retries=Retry(total=3, backoff_factor=1)))
     for scheme in ["http", "https"]:
         if scheme in proxies:
             env[scheme.upper() + "_PROXY"] = proxies[scheme]
@@ -61,26 +67,28 @@ def main():
         raise RuntimeError("No saved GitHub credential found")
 
     def request(path, payload=None):
-        req = urllib.request.Request(
+        response = http.request(
+            "POST" if payload is not None else "GET",
             "https://api.github.com" + path,
-            data=json.dumps(payload).encode() if payload is not None else None,
+            json=payload,
             headers={
                 "Authorization": "Bearer " + token,
                 "Accept": "application/vnd.github+json",
                 "Content-Type": "application/json",
                 "User-Agent": "cadseq-publisher",
             },
+            timeout=40,
         )
-        with urllib.request.urlopen(req, timeout=40) as response:
-            return json.load(response)
+        response.raise_for_status()
+        return response.json()
 
     if request("/user")["login"].lower() != args.owner.lower():
         raise RuntimeError("Saved credential belongs to a different account")
     repo_path = f"/repos/{args.owner}/{args.repository}"
     try:
         repository = request(repo_path)
-    except urllib.error.HTTPError as error:
-        if error.code != 404:
+    except requests.HTTPError as error:
+        if error.response.status_code != 404:
             raise
         repository = request(
             "/user/repos",
